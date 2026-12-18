@@ -1,5 +1,11 @@
 # Battery State Estimation Lab
 
+![Diagram of microgrid inputs, battery state, and dispatch outputs](https://abhishekmandlik.github.io/battery-preview.png)
+
+**What to compare:** In the hourly simulation, inspect how health-aware and energy-only dispatch rules change storage use and grid imports under the same input profiles.
+
+[Open the Streamlit demo](https://quxuhmqepenq3apjezicdk.streamlit.app/).
+
 Interactive extension of the 2023 IIT Gandhinagar Battery Health Parameter Estimation project (Abhinab Mondal and Abhishek Mandlik; advisor Dr. Pallavi Bharadwaj). App code is newly generated with AI assistance; it is not the original project implementation.
 
 ## Run locally
